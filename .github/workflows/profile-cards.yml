@@ -9,7 +9,7 @@ on:
     paths:
       - .github/workflows/profile-cards.yml
       - scripts/generate-streak.mjs
-      - scripts/match-card-height.mjs
+      - scripts/format-language-card.mjs
 
 permissions:
   contents: write
@@ -44,8 +44,8 @@ jobs:
           path: profile/top-langs.svg
           fail_on_error: "true"
 
-      - name: Match stats and languages card dimensions
-        run: node scripts/match-card-height.mjs
+      - name: Format language card
+        run: node scripts/format-language-card.mjs
 
       - name: Generate GitHub streak
         id: streak

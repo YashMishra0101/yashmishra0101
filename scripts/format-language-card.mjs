@@ -20,4 +20,9 @@ if (!statsSize || !languagesSize || statsSize[2] !== languagesSize[2] ||
 const height = statsSize[4];
 const resized = languages.replace(viewport, (_match, start, width, heightAttribute, _height, viewBox, end) =>
   `${start}${width}${heightAttribute}${height}${viewBox}${width} ${height}${end}`);
-await writeFile(languagesPath, resized);
+
+const languageFont = /(\.lang-name\s*\{\s*font:\s*400\s+)\d+px/;
+if (!languageFont.test(resized)) {
+  throw new Error('The generated language card is missing its label font.');
+}
+await writeFile(languagesPath, resized.replace(languageFont, (_match, font) => `${font}13px`));
