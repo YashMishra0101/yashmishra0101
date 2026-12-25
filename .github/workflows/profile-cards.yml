@@ -6,7 +6,9 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/workflows/profile-cards.yml]
+    paths:
+      - .github/workflows/profile-cards.yml
+      - scripts/generate-streak.mjs
 
 permissions:
   contents: write
@@ -41,11 +43,27 @@ jobs:
           path: profile/top-langs.svg
           fail_on_error: "true"
 
+      - name: Generate GitHub streak
+        id: streak
+        continue-on-error: true
+        env:
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ github.token }}
+          STREAK_TOKEN: ${{ secrets.GITHUB_STREAK_TOKEN }}
+        run: node scripts/generate-streak.mjs
+
       - name: Save updated cards
         run: |
           git add -- profile/stats.svg profile/top-langs.svg
+          if [ "${{ steps.streak.outcome }}" = success ]; then
+            git add -- profile/streak.svg
+          fi
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Refresh GitHub profile cards"
           git push origin HEAD:main
+
+      - name: Report streak generation failure
+        if: steps.streak.outcome == 'failure'
+        run: exit 1
