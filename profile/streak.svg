@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="648" height="140" viewBox="0 0 648 140" role="img" aria-labelledby="title description">
+  <title id="title">GitHub contribution streak</title>
+  <desc id="description">773 contributions. Current streak 1 days. Longest streak 34 days.</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; text-anchor: middle; }
+    .value { fill: #70a5fd; font-size: 30px; font-weight: 700; }
+    .label { fill: #38bdae; font-size: 16px; font-weight: 600; }
+    .date { fill: #a9b1d6; font-size: 12px; }
+  </style>
+  <rect width="648" height="140" rx="6" fill="#1a1b27"/>
+  <path d="M216 23v94m216-94v94" stroke="#353b56"/>
+
+  <g transform="translate(108,0)">
+    <text y="59" class="value">773</text>
+    <text y="88" class="label">Total Contributions</text>
+    <text y="112" class="date">Since Dec 27, 2022</text>
+  </g>
+  <g transform="translate(324,0)">
+    <text y="59" class="value">1</text>
+    <text y="88" class="label">Current Streak</text>
+    <text y="112" class="date">Dec 25, 2026</text>
+  </g>
+  <g transform="translate(540,0)">
+    <text y="59" class="value">34</text>
+    <text y="88" class="label">Longest Streak</text>
+    <text y="112" class="date">Sep 25, 2025 – Oct 28, 2025</text>
+  </g>
+</svg>
