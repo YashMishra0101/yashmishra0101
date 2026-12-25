@@ -104,30 +104,41 @@ const formatDate = (value) => date.format(new Date(value));
 const formatRange = (start, end) => start === end
   ? formatDate(start)
   : `${formatDate(start)} – ${formatDate(end)}`;
-const metrics = [
-  { label: 'Total Contributions', value: total, detail: firstContribution ? `Since ${formatDate(firstContribution)}` : 'No contributions yet' },
-  { label: 'Current Streak', value: current.length, detail: current.length ? formatRange(current.start, current.end) : 'No active streak' },
-  { label: 'Longest Streak', value: longest.length, detail: longest.length ? formatRange(longest.start, longest.end) : 'No streak yet' },
-];
-const columns = metrics.map(({ label, value, detail }, index) => `
-  <g transform="translate(${108 + index * 216},0)">
-    <text y="59" class="value">${number.format(value)}</text>
-    <text y="88" class="label">${label}</text>
-    <text y="112" class="date">${detail}</text>
-  </g>`).join('');
+const totalRange = firstContribution ? `${formatDate(firstContribution)} – Present` : 'No contributions yet';
+const currentRange = current.length ? formatRange(current.start, current.end) : 'No active streak';
+const longestRange = longest.length ? formatRange(longest.start, longest.end) : 'No streak yet';
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="648" height="140" viewBox="0 0 648 140" role="img" aria-labelledby="title description">
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="title description">
   <title id="title">GitHub contribution streak</title>
   <desc id="description">${number.format(total)} contributions. Current streak ${formatDays(current.length)}. Longest streak ${formatDays(longest.length)}.</desc>
   <style>
-    text { font-family: system-ui, sans-serif; text-anchor: middle; }
-    .value { fill: #70a5fd; font-size: 30px; font-weight: 700; }
-    .label { fill: #38bdae; font-size: 16px; font-weight: 600; }
-    .date { fill: #a9b1d6; font-size: 12px; }
+    text { font-family: "Segoe UI", Ubuntu, sans-serif; text-anchor: middle; }
+    .value { fill: #70a5fd; font-size: 28px; font-weight: 700; }
+    .label { fill: #70a5fd; font-size: 14px; }
+    .date { fill: #38bdae; font-size: 12px; }
+    .current .value, .current .label { fill: #bf91f3; font-weight: 700; }
   </style>
-  <rect width="648" height="140" rx="6" fill="#1a1b27"/>
-  <path d="M216 23v94m216-94v94" stroke="#353b56"/>
-${columns}
+  <rect width="495" height="195" rx="4.5" fill="#1a1b27"/>
+  <path d="M165 28v142m165-142v142" stroke="#e4e2e2"/>
+  <g transform="translate(82.5)">
+    <text y="80" class="value">${number.format(total)}</text>
+    <text y="116" class="label">Total Contributions</text>
+    <text y="146" class="date">${totalRange}</text>
+  </g>
+  <g class="current" transform="translate(247.5)">
+    <circle cy="71" r="40" fill="none" stroke="#70a5fd" stroke-width="5"
+      stroke-dasharray="226 26" transform="rotate(-72 0 71)"/>
+    <path fill="#70a5fd" fill-rule="evenodd"
+      d="M1 20c7 6 8 10 8 14a9 9 0 0 1-18 0c0-4 2-7 4-9-.5 4 1 5 3 4 3-1 4-4 3-9Zm2 13c-1 2-5 2-5 5a3.5 3.5 0 0 0 7 0c0-2-1-4-2-5Z"/>
+    <text y="80" class="value">${number.format(current.length)}</text>
+    <text y="140" class="label">Current Streak</text>
+    <text y="166" class="date">${currentRange}</text>
+  </g>
+  <g transform="translate(412.5)">
+    <text y="80" class="value">${number.format(longest.length)}</text>
+    <text y="116" class="label">Longest Streak</text>
+    <text y="146" class="date">${longestRange}</text>
+  </g>
 </svg>
 `;
 

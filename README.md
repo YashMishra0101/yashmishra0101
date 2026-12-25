@@ -108,5 +108,5 @@ I have gained practical experience through internships, freelancing and personal
 </div>
 
 <div align="center">
-  <img width="648" src="./profile/streak.svg" alt="GitHub contribution streak"/>
+  <img height="165" src="./profile/streak.svg" alt="GitHub contribution streak"/>
 </div>
