@@ -96,6 +96,7 @@ for (const [date, count] of [...days].sort(([a], [b]) => a.localeCompare(b))) {
 }
 
 const number = new Intl.NumberFormat('en-US');
+const formatDays = (length) => `${number.format(length)} ${length === 1 ? 'day' : 'days'}`;
 const date = new Intl.DateTimeFormat('en-US', {
   month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC',
 });
@@ -117,7 +118,7 @@ const columns = metrics.map(({ label, value, detail }, index) => `
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="648" height="140" viewBox="0 0 648 140" role="img" aria-labelledby="title description">
   <title id="title">GitHub contribution streak</title>
-  <desc id="description">${number.format(total)} contributions. Current streak ${current.length} days. Longest streak ${longest.length} days.</desc>
+  <desc id="description">${number.format(total)} contributions. Current streak ${formatDays(current.length)}. Longest streak ${formatDays(longest.length)}.</desc>
   <style>
     text { font-family: system-ui, sans-serif; text-anchor: middle; }
     .value { fill: #70a5fd; font-size: 30px; font-weight: 700; }

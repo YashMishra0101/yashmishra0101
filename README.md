@@ -108,5 +108,5 @@ I have gained practical experience through internships, freelancing and personal
 </div>
 
 <div align="center">
-  <img width="650em" height="165em" src="https://github-readme-streak-stats-nnqf.vercel.app?user=YashMishra0101&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img width="648" src="./profile/streak.svg" alt="GitHub contribution streak"/>
 </div>
