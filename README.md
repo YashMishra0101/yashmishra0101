@@ -64,7 +64,8 @@ I have gained practical experience through internships, freelancing and personal
 
 <br/>
 
-```yaml
+<h4>
+<pre>
 Languages  :  JavaScript  •  TypeScript  •  SQL
 Frontend   :  React  •  Zustand  •  TanStack Query
 Backend    :  Node.js  •  Express.js
@@ -73,7 +74,9 @@ BaaS       :  Firebase  •  Supabase
 ORMs       :  Prisma  •  Mongoose
 Testing    :  Vitest  •  Supertest
 DevOps     :  Docker  •  GitHub Actions
-```
+</pre>
+</h4>
+
 
 
 ## Let's Connect
