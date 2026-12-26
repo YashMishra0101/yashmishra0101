@@ -91,7 +91,7 @@ I have gained practical experience through internships, freelancing and personal
   <a href="mailto:yashrkm0011@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Mail"/>
   </a>
-  <a href="https://yashrkmishra.vercel.app" target="_blank">
+  <a href="https://yash-rkm-ishra.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"/>
   </a>
 </div>
