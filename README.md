@@ -1,67 +1,36 @@
-<div align="center">
-  <h1>Hi 👋, I'm Yash RK Mishra</h1>
-
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&height=50&lines=Software+Engineer;PERN+%2F+MERN+Stack;AI+Integration;Application+Security;Testing+%26+Reliable+Backend+Systems;Exploring+Cybersecurity" alt="Typing Animation"/>
-</div>
-
-<div align="center">
-  <img height="170" src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif" alt="Developer Coding Animation"/>
-</div>
+<h1 align="center">Yash RK Mishra</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Based%20in-India-38BDF8?style=flat" alt="Based in India"/>
-  <img src="https://img.shields.io/badge/Status-Coding-38BDF8?style=flat&logo=github&logoColor=white" alt="Coding Status"/>
-  <img src="https://img.shields.io/badge/Open%20to%20Work-Actively%20Seeking-16A34A?style=flat&logo=linkedin&logoColor=white" alt="Open to Work"/>
+  <strong>Software Engineer | PERN/MERN Stack | AI Integration</strong>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/yash-mishra-356280223">
+    <img src="https://img.shields.io/badge/Open%20to%20Work-0EA5E9?style=flat&logo=linkedin&logoColor=white" alt="Open to Work"/>
+  </a>
 </p>
 
 ## About Me
 
-I am a Software Engineer with hands-on experience building full-stack web applications using TypeScript and the PERN/MERN stacks. My current areas of focus include **AI Integration, Application Security, Testing, and Backend Systems**, while actively exploring **Cybersecurity**.
+I am a Software Engineer with hands-on experience building full-stack web applications using TypeScript and the PERN/MERN stacks. My current areas of focus include **AI Integration, Application Security, Testing, and Backend Systems**, while actively exploring Cybersecurity.
 
 My development experience involves internships, freelancing, and personal projects, where I have worked on both frontend and backend systems. I focus on writing clean, maintainable code, building reliable applications, and creating a smooth user experience.
 
-I am currently open to Software Engineering opportunities where I can contribute my technical skills and continue growing professionally.
+I am based in India and currently open to Software Engineering opportunities.
 
 ## Experience
 
-<div align="center">
-  <table>
-    <tr>
-      <th>Role</th>
-      <th>Company</th>
-      <th>Location</th>
-      <th>Duration</th>
-      <th>Work Mode</th>
-    </tr>
-    <tr>
-      <td>Full Stack Developer Intern</td>
-      <td>Sky Mentor Technology</td>
-      <td>Nagpur, India</td>
-      <td>3 months</td>
-      <td>In-office</td>
-    </tr>
-    <tr>
-      <td>Full Stack Developer Intern</td>
-      <td>Coladco</td>
-      <td>Delhi-Faridabad, India</td>
-      <td>3 months</td>
-      <td>Remote</td>
-    </tr>
-    <tr>
-      <td>Freelance Web Developer</td>
-      <td>Self-employed</td>
-      <td>Work from home</td>
-      <td>3 months</td>
-      <td>Remote</td>
-    </tr>
-  </table>
-</div>
+| Role | Company | Location | Duration | Work Mode |
+| :--- | :--- | :--- | :--- | :--- |
+| Full Stack Developer Intern | Sky Mentor Technology | Nagpur, India | 3 months | In-office |
+| Full Stack Developer Intern | Coladco | Delhi-Faridabad, India | 3 months | Remote |
+| Freelance Web Developer | Self-employed | Work from home | 3 months | Remote |
 
 ## Tech Stack
 
 ### Frontend
 
-<div align="center">
+<div>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
@@ -75,7 +44,7 @@ I am currently open to Software Engineering opportunities where I can contribute
 
 ### Backend & Integrations
 
-<div align="center">
+<div>
   <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
@@ -87,16 +56,16 @@ I am currently open to Software Engineering opportunities where I can contribute
 
 ### Databases & Caching
 
-<div align="center">
+<div>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/MongoDB-00684A?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
-  <img src="https://img.shields.io/badge/Neon-00E599?style=for-the-badge" alt="Neon"/>
+  <img src="https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logoColor=black" alt="Neon"/>
 </div>
 
 ### Development Tools & ORM
 
-<div align="center">
+<div>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"/>
   <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose"/>
@@ -106,7 +75,7 @@ I am currently open to Software Engineering opportunities where I can contribute
 
 ### Testing
 
-<div align="center">
+<div>
   <img src="https://img.shields.io/badge/Vitest-252529?style=for-the-badge&logo=vitest&logoColor=6E9F18" alt="Vitest"/>
   <img src="https://img.shields.io/badge/React_Testing_Library-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="React Testing Library"/>
   <img src="https://img.shields.io/badge/SuperTest-333333?style=for-the-badge" alt="SuperTest"/>
@@ -116,7 +85,7 @@ I am currently open to Software Engineering opportunities where I can contribute
 
 ### Deployment, CI/CD & Monitoring
 
-<div align="center">
+<div>
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render"/>
@@ -151,8 +120,4 @@ I am currently open to Software Engineering opportunities where I can contribute
   <a href="https://yash-rk-mishra.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"/>
   </a>
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="400" alt="Animated Divider"/>
 </div>
