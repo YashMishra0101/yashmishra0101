@@ -1,13 +1,17 @@
-<h1 align="center">Yash RK Mishra</h1>
+<h1 align="center">Hi 👋, I'm Yash RK Mishra</h1>
+  
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&height=50&lines=Software+Engineer;PERN+%2F+MERN+Stack;AI+Integration;Application+Security;Testing+%26+Reliable+Backend+Systems;Exploring+Cybersecurity" alt="Typing Animation"/>
+</div>
+
+<div align="center">
+  <img height="170" src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif" alt="Developer Coding Animation"/>
+</div>
 
 <p align="center">
-  <strong>Software Engineer | PERN/MERN Stack | AI Integration</strong>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/yash-mishra-356280223">
-    <img src="https://img.shields.io/badge/Open%20to%20Work-0EA5E9?style=flat&logo=linkedin&logoColor=white" alt="Open to Work"/>
-  </a>
+  <img src="https://img.shields.io/badge/Based%20in-India-38BDF8?style=flat" alt="Based in India"/>
+  <img src="https://img.shields.io/badge/Status-Coding-38BDF8?style=flat&logo=github&logoColor=white" alt="Coding Status"/>
+  <img src="https://img.shields.io/badge/Open%20to%20Work-Actively%20Seeking-16A34A?style=flat&logo=linkedin&logoColor=white" alt="Open to Work"/>
 </p>
 
 ## About Me
