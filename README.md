@@ -37,11 +37,11 @@
 
 ## About Me
 
-I'm **Yash RK Mishra**, a Software Engineer based in India, focused on **Full Stack Development, PERN Stack, MERN Stack, AI Integration, Application Security, and Software Testing**.
+I'm **Yash RK Mishra**, a Software Engineer based in India, focused on **Full Stack Development, PERN Stack, MERN Stack, AI Integration, Application Security, and Software Testing**, while actively exploring **Cybersecurity**.
 
-Through internships, freelance work, and personal projects, I've gained practical experience in frontend and backend development, application architecture, API development, and database management. I focus on building secure, scalable, reliable, and maintainable software while delivering a smooth user experience.
+Through **Internships, Freelance Work, and Personal Projects**, I've gained practical experience in Frontend and Backend Development, Application Architecture, API Development, and Database Management. I focus on building secure, scalable, reliable, and maintainable software while delivering a smooth User Experience.
 
-I am currently seeking **Software Engineering opportunities** where I can contribute my skills, take on meaningful technical challenges, and grow professionally. I am always open to connecting with recruiters, developers, and other technology professionals.
+I am currently seeking **Software Engineering Opportunities** where I can contribute my skills, take on meaningful technical challenges, and grow professionally. I am always open to connecting with Recruiters, Developers, and other Technology Professionals.
 
 ---
 
@@ -112,7 +112,7 @@ A selection of applications I've built and am actively developing, covering AI i
         <img src="https://img.shields.io/badge/Full_Stack-2563EB?style=flat-square" alt="Full Stack"/>
         <img src="https://img.shields.io/badge/Real_Time_Analytics-0891B2?style=flat-square" alt="Real-Time Analytics"/>
       </p>
-      <a href="https://yash-rk-mishra.vercel.app">
+      <a href="https://github.com/YashMishra0101/portfolio-website-with-analytics-dashboard">
         <img
           width="100%"
           src="https://github.com/user-attachments/assets/b0efbe8c-834e-4c3b-9df8-f4ea9b821585"
