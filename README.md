@@ -123,11 +123,12 @@ A selection of applications I've built and am actively developing, covering AI i
         A personal developer portfolio with a dedicated administration dashboard for monitoring visitor activity and managing website content.
       </p>
       <strong>Key features</strong>
-      <ul>
-        <li>Real-time visitor analytics and activity monitoring.</li>
-        <li>Dedicated admin dashboard with secure authentication.</li>
-        <li>Content management for portfolio updates.</li>
-      </ul>
+     <ul>
+       <li>Real-time visitor analytics with geolocation, device insights, and referral tracking.</li>
+       <li>Traffic classification with bot, VPN, proxy, and hosting network detection.</li>
+       <li>Live content management with instant publishing to the public portfolio.</li>
+      <li>Server-verified two-step authentication with device activity and session history.</li>
+    </ul>
       <p align="center">
         <a href="https://github.com/YashMishra0101/portfolio-website-with-analytics-dashboard">
           <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Portfolio Repository"/>
@@ -160,9 +161,10 @@ A selection of applications I've built and am actively developing, covering AI i
       </p>
       <strong>Key features</strong>
       <ul>
-        <li>Task organization and deadline tracking.</li>
-        <li>Personal notes and dedicated focus sessions.</li>
-        <li>Privacy-focused security controls and self-hosting.</li>
+         <li>Task management with subtasks, deadline prioritization, and progress tracking.</li>
+         <li>Personal notes and focus stopwatches with session history.</li>
+         <li>Server-verified two-step authentication, PIN app lock, and device activity monitoring.</li>
+         <li>Privacy-focused self-hosting with PWA installation and offline access.</li>
       </ul>
       <p align="center">
         <a href="https://github.com/YashMishra0101/your-personal-task-manager">
