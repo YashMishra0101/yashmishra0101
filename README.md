@@ -28,6 +28,32 @@ I am based in India and currently open to Software Engineering opportunities.
 | Full Stack Developer Intern | Coladco | Delhi-Faridabad, India | 3 months | Remote |
 | Freelance Web Developer | Self-employed | Work from home | 3 months | Remote |
 
+## Featured Projects
+
+### [Compass — AI-Powered Career Platform](https://github.com/YashMishra0101/compass-ai-powered-career-platform)
+
+![In Development](https://img.shields.io/badge/Status-In%20Development-D97706?style=flat-square)
+
+A full-stack career platform designed to help job seekers analyze resumes with AI, track job applications, research companies with cited sources, and connect through planned real-time voice rooms.
+
+[View Repository](https://github.com/YashMishra0101/compass-ai-powered-career-platform)
+
+### [Portfolio Website with Analytics Dashboard](https://github.com/YashMishra0101/portfolio-website-with-analytics-dashboard)
+
+![Completed](https://img.shields.io/badge/Status-Completed-16A34A?style=flat-square)
+
+A developer portfolio with a dedicated real-time visitor analytics dashboard, content management, and secure admin authentication.
+
+[View Repository](https://github.com/YashMishra0101/portfolio-website-with-analytics-dashboard) · [Live Portfolio](https://yash-rk-mishra.vercel.app)
+
+### [Your Personal Task Manager](https://github.com/YashMishra0101/your-personal-task-manager)
+
+![Completed](https://img.shields.io/badge/Status-Completed-16A34A?style=flat-square)
+
+A self-hosted productivity application featuring task management, deadline tracking, personal notes, focus sessions, and privacy-focused security controls.
+
+[View Repository](https://github.com/YashMishra0101/your-personal-task-manager)
+
 ## Tech Stack
 
 ### Frontend
