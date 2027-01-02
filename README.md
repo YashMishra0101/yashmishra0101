@@ -288,9 +288,9 @@ A self-hosted productivity application that brings task management, personal not
     <img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)"/>
   </a>
   &nbsp;
-  <a href="mailto:yashrkm0011@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+ <a href="https://mail.google.com/mail/?view=cm&fs=1&to=yashrkm0011@gmail.com">
+   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+ </a>
   &nbsp;
   <a href="https://yash-rk-mishra.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website"/>
