@@ -63,100 +63,119 @@ I am currently seeking **Software Engineering opportunities** where I can contri
 
 A selection of applications I've built and am actively developing, covering AI integration, analytics, productivity, and full-stack engineering.
 
-### 01. [Compass AI-Powered Career Platform](https://github.com/YashMishra0101/compass-ai-powered-career-platform)
-
-<p>
-  <img src="https://img.shields.io/badge/Status-In_Development-D97706?style=flat-square" alt="In Development"/>
-  <img src="https://img.shields.io/badge/Full_Stack-2563EB?style=flat-square" alt="Full Stack"/>
-  <img src="https://img.shields.io/badge/AI_Integration-7C3AED?style=flat-square" alt="AI Integration"/>
-</p>
-
-<a href="https://github.com/YashMishra0101/compass-ai-powered-career-platform">
-  <img
-    width="100%"
-    src="https://github.com/user-attachments/assets/7667f028-fe49-4613-98d1-18bf180acb42"
-    alt="Compass — AI-Powered Career Platform Preview"
-  />
-</a>
-
-An AI-powered career management platform designed to help job seekers organize applications, improve their resumes, research companies, and prepare for interviews.
-
-**Planned capabilities**
-
-- AI-powered resume analysis with personalized feedback and scan history.
-- Job application tracking with interview scheduling and dashboard insights.
-- AI-powered company research with source links and publication dates.
-- Real-time community voice rooms for interview preparation and peer discussions.
-
-<p>
-  <a href="https://github.com/YashMishra0101/compass-ai-powered-career-platform">
-    <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Compass Repository"/>
-  </a>
-</p>
-
----
-
-### 02. [Portfolio Website with Analytics Dashboard](https://github.com/YashMishra0101/portfolio-website-with-analytics-dashboard)
-
-<p>
-  <img src="https://img.shields.io/badge/Status-Completed-16A34A?style=flat-square" alt="Completed"/>
-  <img src="https://img.shields.io/badge/Full_Stack-2563EB?style=flat-square" alt="Full Stack"/>
-  <img src="https://img.shields.io/badge/Real_Time_Analytics-0891B2?style=flat-square" alt="Real-Time Analytics"/>
-</p>
-
-<a href="https://yash-rk-mishra.vercel.app">
-  <img
-    width="100%"
-    src="https://github.com/user-attachments/assets/b0efbe8c-834e-4c3b-9df8-f4ea9b821585"
-    alt="Developer portfolio website and real-time visitor analytics dashboard"
-  />
-</a>
-
-A personal developer portfolio with a dedicated administration dashboard for monitoring visitor activity and managing website content.
-
-**Key features**
-
-- Real-time visitor analytics and activity monitoring.
-- Dedicated admin dashboard with secure authentication.
-- Content management for portfolio updates.
-
-<p>
-  <a href="https://github.com/YashMishra0101/portfolio-website-with-analytics-dashboard">
-    <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Portfolio Repository"/>
-  </a>
-</p>
-
----
-
-### 03. [Your Personal Task Manager](https://github.com/YashMishra0101/your-personal-task-manager)
-
-<p>
-  <img src="https://img.shields.io/badge/Status-Completed-16A34A?style=flat-square" alt="Completed"/>
-  <img src="https://img.shields.io/badge/Full_Stack-2563EB?style=flat-square" alt="Full Stack"/>
-  <img src="https://img.shields.io/badge/Productivity-7C3AED?style=flat-square" alt="Productivity"/>
-</p>
-
-<a href="https://github.com/YashMishra0101/your-personal-task-manager">
-  <img
-    width="100%"
-    src="https://github.com/user-attachments/assets/871b9fe4-81a9-461d-9d74-17a65f3cb9a7"
-    alt="Personal Task Manager showing tasks, notes, deadlines, and productivity tools"
-  />
-</a>
-
-A self-hosted productivity application that brings task management, personal notes, deadlines, and focus sessions into one workspace.
-
-**Key features**
-
-- Task organization and deadline tracking.
-- Personal notes and dedicated focus sessions.
-- Privacy-focused security controls and self-hosting.
-
-<p>
-  <a href="https://github.com/YashMishra0101/your-personal-task-manager">
-    <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Task Manager Repository"/>
-  </a>
-</p>
+<table width="100%">
+  <tr>
+    <!-- ==================== COMPASS ==================== -->
+    <td width="50%" valign="top">
+      <h3 align="center">
+        <a href="https://github.com/YashMishra0101/compass-ai-powered-career-platform">
+          Compass AI-Powered Career Platform
+        </a>
+      </h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Status-In_Development-D97706?style=flat-square" alt="In Development"/>
+        <img src="https://img.shields.io/badge/Full_Stack-2563EB?style=flat-square" alt="Full Stack"/>
+        <img src="https://img.shields.io/badge/AI_Integration-7C3AED?style=flat-square" alt="AI Integration"/>
+      </p>
+      <a href="https://github.com/YashMishra0101/compass-ai-powered-career-platform">
+        <img
+          width="100%"
+          src="https://github.com/user-attachments/assets/7667f028-fe49-4613-98d1-18bf180acb42"
+          alt="Compass AI-Powered Career Platform Preview"
+        />
+      </a>
+      <p>
+        An AI-powered career management platform designed to help job seekers organize applications, improve their resumes, research companies, and prepare for interviews.
+      </p>
+      <strong>Planned capabilities</strong>
+      <ul>
+        <li>AI-powered resume analysis with personalized feedback and scan history.</li>
+        <li>Job application tracking with interview scheduling and dashboard insights.</li>
+        <li>AI-powered company research with source links and publication dates.</li>
+        <li>Real-time community voice rooms for interview preparation and peer discussions.</li>
+      </ul>
+      <p align="center">
+        <a href="https://github.com/YashMishra0101/compass-ai-powered-career-platform">
+          <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Compass Repository"/>
+        </a>
+      </p>
+    </td>
+    <!-- ==================== PORTFOLIO ==================== -->
+    <td width="50%" valign="top">
+      <h3 align="center">
+        <a href="https://github.com/YashMishra0101/portfolio-website-with-analytics-dashboard">
+          Portfolio Website with Analytics Dashboard
+        </a>
+      </h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Status-Completed-16A34A?style=flat-square" alt="Completed"/>
+        <img src="https://img.shields.io/badge/Full_Stack-2563EB?style=flat-square" alt="Full Stack"/>
+        <img src="https://img.shields.io/badge/Real_Time_Analytics-0891B2?style=flat-square" alt="Real-Time Analytics"/>
+      </p>
+      <a href="https://yash-rk-mishra.vercel.app">
+        <img
+          width="100%"
+          src="https://github.com/user-attachments/assets/b0efbe8c-834e-4c3b-9df8-f4ea9b821585"
+          alt="Developer portfolio website and real-time visitor analytics dashboard"
+        />
+      </a>
+      <p>
+        A personal developer portfolio with a dedicated administration dashboard for monitoring visitor activity and managing website content.
+      </p>
+      <strong>Key features</strong>
+      <ul>
+        <li>Real-time visitor analytics and activity monitoring.</li>
+        <li>Dedicated admin dashboard with secure authentication.</li>
+        <li>Content management for portfolio updates.</li>
+      </ul>
+      <p align="center">
+        <a href="https://github.com/YashMishra0101/portfolio-website-with-analytics-dashboard">
+          <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Portfolio Repository"/>
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <!-- ==================== TASK MANAGER ==================== -->
+    <td width="50%" valign="top">
+      <h3 align="center">
+        <a href="https://github.com/YashMishra0101/your-personal-task-manager">
+          Your Personal Task Manager
+        </a>
+      </h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Status-Completed-16A34A?style=flat-square" alt="Completed"/>
+        <img src="https://img.shields.io/badge/Full_Stack-2563EB?style=flat-square" alt="Full Stack"/>
+        <img src="https://img.shields.io/badge/Productivity-7C3AED?style=flat-square" alt="Productivity"/>
+      </p>
+      <a href="https://github.com/YashMishra0101/your-personal-task-manager">
+        <img
+          width="100%"
+          src="https://github.com/user-attachments/assets/871b9fe4-81a9-461d-9d74-17a65f3cb9a7"
+          alt="Personal Task Manager showing tasks, notes, deadlines, and productivity tools"
+        />
+      </a>
+      <p>
+        A self-hosted productivity application that brings task management, personal notes, deadlines, and focus sessions into one workspace.
+      </p>
+      <strong>Key features</strong>
+      <ul>
+        <li>Task organization and deadline tracking.</li>
+        <li>Personal notes and dedicated focus sessions.</li>
+        <li>Privacy-focused security controls and self-hosting.</li>
+      </ul>
+      <p align="center">
+        <a href="https://github.com/YashMishra0101/your-personal-task-manager">
+          <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Task Manager Repository"/>
+        </a>
+      </p>
+    </td>
+    <!-- ==================== FUTURE PROJECT ==================== -->
+    <td width="50%" valign="top">
+      <!-- Add your fourth project here -->
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -288,9 +307,9 @@ A self-hosted productivity application that brings task management, personal not
     <img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)"/>
   </a>
   &nbsp;
- <a href="https://mail.google.com/mail/?view=cm&fs=1&to=yashrkm0011@gmail.com">
-   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
- </a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=yashrkm0011@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
   &nbsp;
   <a href="https://yash-rk-mishra.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website"/>
