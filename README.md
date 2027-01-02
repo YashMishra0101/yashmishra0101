@@ -23,32 +23,25 @@
   <img src="https://img.shields.io/badge/Open_to_Work-Actively_Seeking-16A34A?style=flat-square" alt="Open to Work"/>
 </p>
 
+<!-- ==================== ABOUT ME ==================== -->
+
 <p align="center">
-  <a href="https://yash-rk-mishra.vercel.app"><strong>Portfolio</strong></a>
+  <strong>AI Integration</strong>
   &nbsp; • &nbsp;
-  <a href="https://www.linkedin.com/in/yash-mishra-356280223"><strong>LinkedIn</strong></a>
+  <strong>Application Security</strong>
   &nbsp; • &nbsp;
-  <a href="https://x.com/YashRKMishra1"><strong>X (Twitter)</strong></a>
-  &nbsp; • &nbsp;
-  <a href="mailto:yashrkm0011@gmail.com"><strong>Email</strong></a>
+  <strong>Software Testing</strong>
 </p>
 
 ---
 
-<!-- ==================== ABOUT ME ==================== -->
-
 ## About Me
 
-I'm **Yash RK Mishra**, a Software Engineer based in India with hands-on experience building full-stack web applications using **TypeScript, React, Node.js, Express.js, PostgreSQL, and MongoDB**.
+I'm **Yash RK Mishra**, a Software Engineer based in India, focused on **Full Stack Development, PERN Stack, MERN Stack, AI Integration, Application Security, and Software Testing**.
 
-Through internships, freelance work, and personal projects, I've worked across frontend and backend development, from designing responsive user interfaces to building APIs, managing databases, and implementing authentication.
+Through internships, freelance work, and personal projects, I've gained practical experience in frontend and backend development, application architecture, API development, and database management. I focus on building secure, scalable, reliable, and maintainable software while delivering a smooth user experience.
 
-I enjoy turning real-world problems into practical software, with an emphasis on maintainable code, application security, reliability, and user experience.
-
-- **Currently building** — Compass, an AI-powered career management platform.
-- **Technical focus** — Full-stack development, AI integration, application security, and software testing.
-- **Currently exploring** — Cybersecurity, backend architecture, and system reliability.
-- **Open to opportunities** — Software Engineer, Full-Stack, Frontend, and Backend Developer roles.
+I am currently seeking **Software Engineering opportunities** where I can contribute my skills, take on meaningful technical challenges, and grow professionally. I am always open to connecting with recruiters, developers, and other technology professionals.
 
 ---
 
