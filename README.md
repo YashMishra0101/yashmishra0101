@@ -1,151 +1,307 @@
+<!-- ==================== PROFILE HEADER ==================== -->
+
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&height=50&lines=Software+Engineer;PERN+%2F+MERN+Stack;AI+Integration;Application+Security;Testing+%26+Reliable+Backend+Systems;Exploring+Cybersecurity" alt="Typing Animation"/>
+  <img
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=27&duration=2500&pause=1200&color=0EA5E9&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Software+Engineer;Full-Stack+Developer;PERN+%2F+MERN+Stack;AI+Integration;Application+Security;Software+Testing;Building+Reliable+Backend+Systems;Exploring+Cybersecurity"
+    alt="Animated introduction highlighting my software engineering interests"
+  />
 </div>
 
 <div align="center">
-  <img height="170" src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif" alt="Developer Coding Animation"/>
+  <img
+    height="180"
+    src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif"
+    alt="Developer working on a computer"
+  />
 </div>
+
+<br/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Based%20in-India-38BDF8?style=flat" alt="Based in India"/>
-  <img src="https://img.shields.io/badge/Status-Coding-38BDF8?style=flat&logo=github&logoColor=white" alt="Coding Status"/>
-  <img src="https://img.shields.io/badge/Open%20to%20Work-Actively%20Seeking-16A34A?style=flat&logo=linkedin&logoColor=white" alt="Open to Work"/>
+  <img src="https://img.shields.io/badge/Based_in-India-0284C7?style=flat-square" alt="Based in India"/>
+  <img src="https://img.shields.io/badge/Focus-Full_Stack_Development-2563EB?style=flat-square" alt="Full Stack Development"/>
+  <img src="https://img.shields.io/badge/Open_to_Work-Actively_Seeking-16A34A?style=flat-square" alt="Open to Work"/>
 </p>
+
+<p align="center">
+  <a href="https://yash-rk-mishra.vercel.app"><strong>Portfolio</strong></a>
+  &nbsp; • &nbsp;
+  <a href="https://www.linkedin.com/in/yash-mishra-356280223"><strong>LinkedIn</strong></a>
+  &nbsp; • &nbsp;
+  <a href="https://x.com/YashRKMishra1"><strong>X (Twitter)</strong></a>
+  &nbsp; • &nbsp;
+  <a href="mailto:yashrkm0011@gmail.com"><strong>Email</strong></a>
+</p>
+
+---
+
+<!-- ==================== ABOUT ME ==================== -->
 
 ## About Me
 
-I am **Yash RK Mishra**, a Software Engineer with hands-on experience building full-stack web applications using TypeScript and the PERN/MERN stacks. My current areas of focus include **AI Integration, Application Security, Testing, and Backend Systems**, while actively exploring **Cybersecurity**.
+I'm **Yash RK Mishra**, a Software Engineer based in India with hands-on experience building full-stack web applications using **TypeScript, React, Node.js, Express.js, PostgreSQL, and MongoDB**.
 
-My development experience involves internships, freelancing, and personal projects, where I have worked on both frontend and backend systems. I focus on writing clean, maintainable code, building reliable applications, and creating a smooth user experience.
+Through internships, freelance work, and personal projects, I've worked across frontend and backend development, from designing responsive user interfaces to building APIs, managing databases, and implementing authentication.
 
-I am based in India and currently open to Software Engineering opportunities.
+I enjoy turning real-world problems into practical software, with an emphasis on maintainable code, application security, reliability, and user experience.
+
+- **Currently building** — Compass, an AI-powered career management platform.
+- **Technical focus** — Full-stack development, AI integration, application security, and software testing.
+- **Currently exploring** — Cybersecurity, backend architecture, and system reliability.
+- **Open to opportunities** — Software Engineer, Full-Stack, Frontend, and Backend Developer roles.
+
+---
+
+<!-- ==================== EXPERIENCE ==================== -->
 
 ## Experience
 
-| Role | Company | Location | Duration | Work Mode |
-| :--- | :--- | :--- | :--- | :--- |
-| Full Stack Developer Intern | Sky Mentor Technology | Nagpur, India | 3 months | In-office |
-| Full Stack Developer Intern | Coladco | Delhi-Faridabad, India | 3 months | Remote |
-| Freelance Web Developer | Self-employed | Work from home | 3 months | Remote |
+| Role | Organization | Location | Duration | Work Mode |
+| :--- | :--- | :--- | :---: | :---: |
+| **Full-Stack Developer Intern** | Sky Mentor Technology | Nagpur, India | 3 months | On-site |
+| **Full-Stack Developer Intern** | Coladco | Delhi–Faridabad, India | 3 months | Remote |
+| **Freelance Web Developer** | Self-employed | India | 3 months | Remote |
+
+---
+
+<!-- ==================== FEATURED PROJECTS ==================== -->
 
 ## Featured Projects
 
-### [Compass — AI-Powered Career Platform](https://github.com/YashMishra0101/compass-ai-powered-career-platform)
+A selection of applications I've built and am actively developing, covering AI integration, analytics, productivity, and full-stack engineering.
 
-![In Development](https://img.shields.io/badge/Status-In%20Development-D97706?style=flat-square)
+### 01. [Compass AI-Powered Career Platform](https://github.com/YashMishra0101/compass-ai-powered-career-platform)
 
-A full-stack career platform designed to help job seekers analyze resumes with AI, track job applications, research companies with cited sources, and connect through planned real-time voice rooms.
+<p>
+  <img src="https://img.shields.io/badge/Status-In_Development-D97706?style=flat-square" alt="In Development"/>
+  <img src="https://img.shields.io/badge/Full_Stack-2563EB?style=flat-square" alt="Full Stack"/>
+  <img src="https://img.shields.io/badge/AI_Integration-7C3AED?style=flat-square" alt="AI Integration"/>
+</p>
 
-[View Repository](https://github.com/YashMishra0101/compass-ai-powered-career-platform)
+<a href="https://github.com/YashMishra0101/compass-ai-powered-career-platform">
+  <img
+    width="100%"
+    src="https://github.com/user-attachments/assets/7667f028-fe49-4613-98d1-18bf180acb42"
+    alt="Compass — AI-Powered Career Platform Preview"
+  />
+</a>
 
-### [Portfolio Website with Analytics Dashboard](https://github.com/YashMishra0101/portfolio-website-with-analytics-dashboard)
+An AI-powered career management platform designed to help job seekers organize applications, improve their resumes, research companies, and prepare for interviews.
 
-![Completed](https://img.shields.io/badge/Status-Completed-16A34A?style=flat-square)
+**Planned capabilities**
 
-A developer portfolio with a dedicated real-time visitor analytics dashboard, content management, and secure admin authentication.
+- AI-powered resume analysis with personalized feedback and scan history.
+- Job application tracking with interview scheduling and dashboard insights.
+- AI-powered company research with source links and publication dates.
+- Real-time community voice rooms for interview preparation and peer discussions.
 
-[View Repository](https://github.com/YashMishra0101/portfolio-website-with-analytics-dashboard) · [Live Portfolio](https://yash-rk-mishra.vercel.app)
+<p>
+  <a href="https://github.com/YashMishra0101/compass-ai-powered-career-platform">
+    <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Compass Repository"/>
+  </a>
+</p>
 
-### [Your Personal Task Manager](https://github.com/YashMishra0101/your-personal-task-manager)
+---
 
-![Completed](https://img.shields.io/badge/Status-Completed-16A34A?style=flat-square)
+### 02. [Portfolio Website with Analytics Dashboard](https://github.com/YashMishra0101/portfolio-website-with-analytics-dashboard)
 
-A self-hosted productivity application featuring task management, deadline tracking, personal notes, focus sessions, and privacy-focused security controls.
+<p>
+  <img src="https://img.shields.io/badge/Status-Completed-16A34A?style=flat-square" alt="Completed"/>
+  <img src="https://img.shields.io/badge/Full_Stack-2563EB?style=flat-square" alt="Full Stack"/>
+  <img src="https://img.shields.io/badge/Real_Time_Analytics-0891B2?style=flat-square" alt="Real-Time Analytics"/>
+</p>
 
-[View Repository](https://github.com/YashMishra0101/your-personal-task-manager)
+<a href="https://yash-rk-mishra.vercel.app">
+  <img
+    width="100%"
+    src="https://github.com/user-attachments/assets/b0efbe8c-834e-4c3b-9df8-f4ea9b821585"
+    alt="Developer portfolio website and real-time visitor analytics dashboard"
+  />
+</a>
+
+A personal developer portfolio with a dedicated administration dashboard for monitoring visitor activity and managing website content.
+
+**Key features**
+
+- Real-time visitor analytics and activity monitoring.
+- Dedicated admin dashboard with secure authentication.
+- Content management for portfolio updates.
+
+<p>
+  <a href="https://github.com/YashMishra0101/portfolio-website-with-analytics-dashboard">
+    <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Portfolio Repository"/>
+  </a>
+</p>
+
+---
+
+### 03. [Your Personal Task Manager](https://github.com/YashMishra0101/your-personal-task-manager)
+
+<p>
+  <img src="https://img.shields.io/badge/Status-Completed-16A34A?style=flat-square" alt="Completed"/>
+  <img src="https://img.shields.io/badge/Full_Stack-2563EB?style=flat-square" alt="Full Stack"/>
+  <img src="https://img.shields.io/badge/Productivity-7C3AED?style=flat-square" alt="Productivity"/>
+</p>
+
+<a href="https://github.com/YashMishra0101/your-personal-task-manager">
+  <img
+    width="100%"
+    src="https://github.com/user-attachments/assets/871b9fe4-81a9-461d-9d74-17a65f3cb9a7"
+    alt="Personal Task Manager showing tasks, notes, deadlines, and productivity tools"
+  />
+</a>
+
+A self-hosted productivity application that brings task management, personal notes, deadlines, and focus sessions into one workspace.
+
+**Key features**
+
+- Task organization and deadline tracking.
+- Personal notes and dedicated focus sessions.
+- Privacy-focused security controls and self-hosting.
+
+<p>
+  <a href="https://github.com/YashMishra0101/your-personal-task-manager">
+    <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Task Manager Repository"/>
+  </a>
+</p>
+
+---
+
+<!-- ==================== TECH STACK ==================== -->
 
 ## Tech Stack
 
-### Frontend
+### Languages & Frontend
 
-<div>
+<p>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
   <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="TanStack Query"/>
   <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge" alt="Zustand"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
   <img src="https://img.shields.io/badge/shadcn%2Fui-18181B?style=for-the-badge&logo=shadcnui&logoColor=white" alt="shadcn/ui"/>
   <img src="https://img.shields.io/badge/Ant_Design-0170FE?style=for-the-badge&logo=antdesign&logoColor=white" alt="Ant Design"/>
-  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router"/>
-</div>
+</p>
 
 ### Backend & Integrations
 
-<div>
-  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
+<p>
+  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express.js-18181B?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
   <img src="https://img.shields.io/badge/Supabase-1C1C1C?style=for-the-badge&logo=supabase&logoColor=3FCF8E" alt="Supabase"/>
   <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod"/>
   <img src="https://img.shields.io/badge/BullMQ-B91C1C?style=for-the-badge" alt="BullMQ"/>
-  <img src="https://img.shields.io/badge/LiveKit-18181B?style=for-the-badge" alt="LiveKit"/>
-</div>
+  <img src="https://img.shields.io/badge/LiveKit-18181B?style=for-the-badge&logo=livekit&logoColor=white" alt="LiveKit"/>
+</p>
 
-### Databases & Caching
+### Databases, Caching & ORM
 
-<div>
+<p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/MongoDB-00684A?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
   <img src="https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logoColor=black" alt="Neon"/>
-</div>
-
-### Development Tools & ORM
-
-<div>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"/>
   <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose"/>
+</p>
+
+### Development Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
   <img src="https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=black" alt="pnpm"/>
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
-</div>
+  <img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint"/>
+  <img src="https://img.shields.io/badge/Prettier-1A2B34?style=for-the-badge&logo=prettier&logoColor=F7B93E" alt="Prettier"/>
+</p>
 
-### Testing
+### Testing & Quality Assurance
 
-<div>
-  <img src="https://img.shields.io/badge/Vitest-252529?style=for-the-badge&logo=vitest&logoColor=6E9F18" alt="Vitest"/>
+<p>
+  <img src="https://img.shields.io/badge/Vitest-252529?style=for-the-badge&logo=vitest&logoColor=A3E635" alt="Vitest"/>
   <img src="https://img.shields.io/badge/React_Testing_Library-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="React Testing Library"/>
   <img src="https://img.shields.io/badge/SuperTest-333333?style=for-the-badge" alt="SuperTest"/>
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" alt="Playwright"/>
   <img src="https://img.shields.io/badge/Grafana_k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white" alt="Grafana k6"/>
-</div>
+</p>
 
-### Deployment, CI/CD & Monitoring
+### Deployment & CI/CD
 
-<div>
+<p>
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render"/>
-  <img src="https://img.shields.io/badge/Pino-4D7C0F?style=for-the-badge" alt="Pino"/>
+</p>
+
+### Logging & Monitoring
+
+<p>
+  <img src="https://img.shields.io/badge/Pino-4D7C0F?style=for-the-badge&logo=pino&logoColor=white" alt="Pino"/>
   <img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" alt="Sentry"/>
   <img src="https://img.shields.io/badge/UptimeRobot-3BD671?style=for-the-badge&logo=uptimerobot&logoColor=black" alt="UptimeRobot"/>
-</div>
+</p>
 
-## GitHub Stats
+---
+
+<!-- ==================== GITHUB STATISTICS ==================== -->
+
+## GitHub Statistics
 
 <div align="center">
-  <img height="165" src="./profile/stats.svg" alt="GitHub Stats"/>
-  <img height="165" src="./profile/top-langs.svg" alt="Most Used Languages"/>
+  <img
+    height="165"
+    src="./profile/stats.svg"
+    alt="Yash RK Mishra's GitHub statistics"
+  />
+  <img
+    height="165"
+    src="./profile/top-langs.svg"
+    alt="Most used programming languages"
+  />
 </div>
 
+<br/>
+
 <div align="center">
-  <img height="165" src="./profile/streak.svg" alt="GitHub Contribution Streak"/>
+  <img
+    height="165"
+    src="./profile/streak.svg"
+    alt="GitHub contribution streak"
+  />
 </div>
+
+---
+
+<!-- ==================== CONTACT ==================== -->
 
 ## Let's Connect
+
+<p align="center">
+  I'm open to software engineering opportunities, technical discussions,
+  and collaborations on meaningful projects.
+</p>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/yash-mishra-356280223">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
+  &nbsp;
   <a href="https://x.com/YashRKMishra1">
-    <img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
+    <img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)"/>
   </a>
+  &nbsp;
   <a href="mailto:yashrkm0011@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
+  &nbsp;
   <a href="https://yash-rk-mishra.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website"/>
   </a>
 </div>
+
+<br/>
