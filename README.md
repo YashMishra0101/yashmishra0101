@@ -1,5 +1,3 @@
-<h1 align="center">Hi 👋, I'm Yash RK Mishra</h1>
-  
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&height=50&lines=Software+Engineer;PERN+%2F+MERN+Stack;AI+Integration;Application+Security;Testing+%26+Reliable+Backend+Systems;Exploring+Cybersecurity" alt="Typing Animation"/>
 </div>
@@ -16,7 +14,7 @@
 
 ## About Me
 
-I am a Software Engineer with hands-on experience building full-stack web applications using TypeScript and the PERN/MERN stacks. My current areas of focus include **AI Integration, Application Security, Testing, and Backend Systems**, while actively exploring Cybersecurity.
+I am **Yash RK Mishra**, a Software Engineer with hands-on experience building full-stack web applications using TypeScript and the PERN/MERN stacks. My current areas of focus include **AI Integration, Application Security, Testing, and Backend Systems**, while actively exploring **Cybersecurity**.
 
 My development experience involves internships, freelancing, and personal projects, where I have worked on both frontend and backend systems. I focus on writing clean, maintainable code, building reliable applications, and creating a smooth user experience.
 
