@@ -37,11 +37,11 @@
 
 ## About Me
 
-I'm **Yash RK Mishra**, a Software Engineer based in India, focused on **Full Stack Development, PERN Stack, MERN Stack, AI Integration, Application Security, and Software Testing**, while actively exploring **Cybersecurity**.
+I am **Yash RK Mishra**, a Software Engineer based in India with hands-on experience in **Full Stack Development** using **TypeScript, PERN Stack, and MERN Stack**. I focus on building scalable, secure, and reliable web applications, with an emphasis on **AI Integration, Application Security, and Software Testing**. I have also recently started exploring **Cybersecurity**.
 
-Through **Internships, Freelance Work, and Personal Projects**, I've gained practical experience in Frontend and Backend Development, Application Architecture, API Development, and Database Management. I focus on building secure, scalable, reliable, and maintainable software while delivering a smooth User Experience.
+My experience includes **Internships, Freelance Work, and Personal Projects**, where I have worked on both frontend and backend development. I enjoy building applications from scratch, solving technical problems, and writing clean, maintainable code.
 
-I am currently seeking **Software Engineering Opportunities** where I can contribute my skills, take on meaningful technical challenges, and grow professionally. I am always open to connecting with Recruiters, Developers, and other Technology Professionals.
+I am currently seeking **Software Engineering Opportunities** where I can apply my skills, take on new technical challenges, and grow as an engineer. I am always open to connecting with recruiters, developers, and other technology professionals.
 
 ---
 
