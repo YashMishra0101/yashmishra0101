@@ -181,6 +181,37 @@ A selection of applications I've built and am actively developing, covering AI i
 
 ---
 
+<!-- ==================== OPEN SOURCE CONTRIBUTIONS ==================== -->
+
+## Open Source Contributions
+
+<table width="100%">
+  <tr>
+    <td valign="top">
+      <h3>
+        <a href="https://github.com/vercel-community/php">Vercel Community — PHP Runtime</a>
+      </h3>
+      <p>
+        <img src="https://img.shields.io/badge/Status-Merged-8957E5?style=flat-square" alt="Merged Pull Request"/>
+        <img src="https://img.shields.io/badge/Bug_Fix-2563EB?style=flat-square" alt="Bug Fix"/>
+      </p>
+      <p>
+        Fixed a build failure in the PHP runtime by updating the renamed Node.js version function to <code>getRuntimeNodeVersion</code> in <code>@vercel/build-utils</code>.
+      </p>
+      <p>
+        <strong>Pull Request:</strong> #595 &nbsp; • &nbsp; <strong>Merged:</strong> January 15, 2026
+      </p>
+      <p>
+        <a href="https://github.com/vercel-community/php/pull/595">
+          <img src="https://img.shields.io/badge/View_Contribution-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Vercel Community Contribution"/>
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
 <!-- ==================== TECH STACK ==================== -->
 
 ## Tech Stack
@@ -259,37 +290,6 @@ A selection of applications I've built and am actively developing, covering AI i
   <img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" alt="Sentry"/>
   <img src="https://img.shields.io/badge/UptimeRobot-3BD671?style=for-the-badge&logo=uptimerobot&logoColor=black" alt="UptimeRobot"/>
 </p>
-
----
-
-<!-- ==================== OPEN SOURCE CONTRIBUTIONS ==================== -->
-
-## Open Source Contributions
-
-<table width="100%">
-  <tr>
-    <td valign="top">
-      <h3>
-        <a href="https://github.com/vercel-community/php">Vercel Community — PHP Runtime</a>
-      </h3>
-      <p>
-        <img src="https://img.shields.io/badge/Status-Merged-8957E5?style=flat-square" alt="Merged Pull Request"/>
-        <img src="https://img.shields.io/badge/Bug_Fix-2563EB?style=flat-square" alt="Bug Fix"/>
-      </p>
-      <p>
-        Fixed a build failure in the PHP runtime by updating the renamed Node.js version function to <code>getRuntimeNodeVersion</code> in <code>@vercel/build-utils</code>.
-      </p>
-      <p>
-        <strong>Pull Request:</strong> #595 &nbsp; • &nbsp; <strong>Merged:</strong> January 15, 2026
-      </p>
-      <p>
-        <a href="https://github.com/vercel-community/php/pull/595">
-          <img src="https://img.shields.io/badge/View_Contribution-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Vercel Community Contribution"/>
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
 
 ---
 
